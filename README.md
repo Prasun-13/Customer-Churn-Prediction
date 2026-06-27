@@ -195,10 +195,10 @@ Trained 3 classification models with 5-fold Stratified Cross-Validation:
 
 ## 👤 Author
 
-**[Your Name]**  
-Internship Project — Machine Learning & Data Science  
-📧 your.email@example.com  
-🔗 [LinkedIn](https://linkedin.com/in/yourprofile) | [GitHub](https://github.com/yourusername)
+**[Prasun Kumar]**  
+Internship Project — Data Analytics Internship  
+📧 prasunk810@gmail.com  
+🔗 [LinkedIn](https://www.linkedin.com/in/prasun-kumar-kp2813/) | [GitHub](https://github.com/Prasun-13)
 
 ---
 
