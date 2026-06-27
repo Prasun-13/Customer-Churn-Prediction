@@ -1,0 +1,4 @@
+Model,CV AUC,Accuracy,Recall,ROC-AUC,F1-Score,Best?
+Logistic Regression,0.803,0.7181,0.7579,0.7984,0.4337,
+Random Forest,0.96,0.9385,0.8211,0.9088,0.7919,
+XGBoost,0.975,0.9475,0.8421,0.9125,0.8205,✅
